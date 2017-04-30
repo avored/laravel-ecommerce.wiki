@@ -2,18 +2,24 @@
 
 Module is very important part of any framework enhancement in regards to adding new feature.
 
-### Directory Structure
+##### List of the base modules available now
 
-All the custom modules resided into the modules/community directory.
+* Cart
+* Catalog
+* Checkout
+* Install
+* Order
+* Page
+* Paypal
+* System
+* TaxClass
+* User
 
-`modules`  
-  `community`  
-       `CompanyName`  
-            `ModuleName`  
-                `Controllers`  
-                `Models`  
-                `routes`  
-                `views`  
-                `Module.php`
-      
-   
+### All the custom modules resided into the modules/community directory.
+
+##### List of the community modules available now
+
+* ContactUs
+* Feature
+* FreeShipping
+* Pickup
