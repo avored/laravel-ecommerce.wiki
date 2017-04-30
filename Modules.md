@@ -1,6 +1,8 @@
-#Modules
+# Modules 
 
 Module is very important part of any framework enhancement in regards to adding new feature.
+
+## Base Modules
 
 ##### List of the base modules available now
 
@@ -15,7 +17,7 @@ Module is very important part of any framework enhancement in regards to adding 
 * TaxClass
 * User
 
-### All the custom modules resided into the modules/community directory.
+## Community Module
 
 ##### List of the community modules available now
 
