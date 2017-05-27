@@ -1,4 +1,4 @@
-# Hello World Mage2 Module Development
+# Mage2 Laravel Ecommerce Hello World Module
 
 Step1: Create Appropriate Folders as shown in Image Here
 
