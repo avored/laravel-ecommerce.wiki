@@ -42,7 +42,7 @@ Query response:
     }
 
 
-#### CategoryAll Query
+#### Category All Query
 
 This query will be helpful to fetch all the categories that avored e-commerce has.
 
@@ -91,6 +91,61 @@ Query Response:
          ]
        }
     }
+
+
+#### Category Query
+
+This query will be helpful to fetch single category information that avored e-commerce has.
+
+Query Request: 
+
+    query GetCategory ($slug: String!){
+      category(slug: $slug) {
+            id
+            name
+            slug
+            description
+            meta_title
+            meta_description
+            created_at
+            updated_at
+            products {
+                id
+                name
+            }
+      }
+    }
+
+Query Response:
+
+    {
+    "data": {
+        "category": {
+            "id": "ed86467f-2190-47d7-aa9a-3ed01380d2c7",
+            "name": "AvoRed",
+            "slug": "avored",
+            "description": null,
+            "meta_title": null,
+            "meta_description": null,
+            "created_at": "2022-01-03 21:27:15",
+            "updated_at": "2022-01-03 21:27:15",
+            "products": [
+                {
+                    "id": "4566f776-fe68-4778-84fd-ee0f33d32845",
+                    "name": "AvoRed Bunk Bed"
+                },
+                {
+                    "id": "d9695819-a1d2-4234-8e25-b46307e8f58c",
+                    "name": "AvoRed Sofa Set"
+                },
+                ...
+                ...
+            ]
+          }
+      }
+    }
+
+
 
 #### Address All Query 
 
@@ -143,3 +198,5 @@ Query Response:
         ]
       }
     }
+
+
