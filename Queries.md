@@ -21,7 +21,7 @@ Query request:
 Query response:  
 
     {
-    "data": {
+      "data": {
         "latestProductQuery": [
             {
                 "name": "AvoRed Bunk Bed",
@@ -37,6 +37,8 @@ Query response:
             },
             ...
             ...
+          ]
+       }
     }
 
 
@@ -86,6 +88,58 @@ Query Response:
             },
             ...
             ...
+         ]
+       }
     }
 
+#### Address All Query 
 
+This query is providing all the address that belongs to a logged-in user. To get the result from this query you need a user auth token.
+
+Query Request: 
+
+    query AddressAllQuery{
+      allAddress {
+        id
+        type
+        first_name
+        last_name
+        company_name
+        phone
+        address1
+        address2
+        city
+        state
+        postcode
+        country_id
+        created_at
+        updated_at
+      }
+    }
+
+Query Response:
+
+    {
+    "data": {
+        "allAddress": [
+            {
+                "id": "45f194e6-072b-48b1-8b5c-7370bf24aedc",
+                "type": "SHIPPING",
+                "first_name": "Purvesh update",
+                "last_name": "Patel",
+                "company_name": "kedeefood ltd",
+                "phone": "0221742345",
+                "address1": "20B Cleland crescent",
+                "address2": "Blockhouse bay",
+                "city": "Auckland",
+                "state": "auckland",
+                "postcode": "0600",
+                "country_id": "3226531b-f87c-4e91-b79d-ddf1988e24b0",
+                "created_at": "2022-01-06 08:13:49",
+                "updated_at": "2022-01-06 21:32:28"
+            },
+            ...
+            ...
+        ]
+      }
+    }
