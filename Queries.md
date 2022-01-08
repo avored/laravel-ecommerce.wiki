@@ -198,9 +198,9 @@ Query Response:
       }
     }
 
-#### Country Options Query 
+#### Country Options Query
 
-This country options query is used to build a dropdown of countries that is set up on avored e-commerce backend. 
+This country options query is used to build a dropdown of countries that is set up on avored e-commerce backend.
 
 Query Request:
 
@@ -230,6 +230,44 @@ Query Response:
        }
     }    
   
+
+#### Cart Items Query
+
+This query is to fetch all the cart items that belongs to a user. To use this query you need to provide the header bearer token but it get the token you not can use the auth mutation without user email and password it will work. 
+
+Query Request: 
+
+    query CartItemAllQuery {
+      cartItems {
+            visitor_id
+            product_id
+            product {
+                id
+                name
+                price
+            }
+            qty
+      }
+    }
+
+Query Response:
+
+    {
+      "data": {
+        "cartItems": [
+            {
+                "visitor_id": "69b6b849-0e9e-4542-8786-24d0f981ed0a",
+                "product_id": "f77a90b8-ee36-4fac-bbee-edad821f3737",
+                "product": {
+                    "id": "f77a90b8-ee36-4fac-bbee-edad821f3737",
+                    "name": "AvoRed Double Bed",
+                    "price": 54.5
+                },
+                "qty": 1
+            }
+        ]
+      }
+    }
 
 #### Address All Query 
 
