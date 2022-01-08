@@ -1,0 +1,1 @@
+# AvoRed GraphQL API queries
