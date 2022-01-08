@@ -1,1 +1,0 @@
-# AvoRed GraphQL API references
