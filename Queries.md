@@ -145,7 +145,31 @@ Query Response:
       }
     }
 
+#### Payment Query
 
+A payment query is used to fetch all available payment options in avored e-commerce.
+
+Query Request: 
+    query Payment Option Query{
+      paymentQuery {
+            name
+            identifier
+            view
+      }
+    }
+
+Query Response:
+
+    {
+    "data": {
+        "paymentQuery": [
+            {
+                "name": "Cash On Delivery",
+                "identifier": "a-cash-on-delivery",
+                "view": "<button\n    class=\"flex items-center justify-between w-full bg-white rounded-md border-2 border-blue-500 p-4 focus:outline-none\">\n    <label class=\"flex items-center\">\n        <input type=\"radio\" checked class=\"form-radio h-5 w-5 text-blue-600\" />\n        <span class=\"ml-2 text-sm text-gray-700\">\n            Cash on Delivery\n        </span>\n    </label>\n    <span class=\"text-gray-600 text-sm\"></span>\n</button>\n"
+            }
+        ]
+    }
 
 #### Address All Query 
 
