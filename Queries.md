@@ -198,6 +198,39 @@ Query Response:
       }
     }
 
+#### Country Options Query 
+
+This country options query is used to build a dropdown of countries that is set up on avored e-commerce backend. 
+
+Query Request:
+
+    query CountryOptionsQuery {
+      countryOptions {
+        label
+        value
+      }
+    }
+
+Query Response:
+
+    {
+      "data": {
+        "countryOptions": [
+            {
+                "label": "British Indian Ocean Territory",
+                "value": "0019be81-56a3-48a7-9d0c-1c393c633ad0"
+            },
+            {
+                "label": "Botswana",
+                "value": "0135dfbc-51b5-4964-823c-fbad3d8f098e"
+            },
+            ...
+            ...
+          ]
+       }
+    }    
+  
+
 #### Address All Query 
 
 This query is providing all the address that belongs to a logged-in user. To get the result from this query you need a user auth token.
