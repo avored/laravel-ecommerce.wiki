@@ -40,5 +40,52 @@ Query response:
     }
 
 
+#### CategoryAll Query
+
+This query will be helpful to fetch all the categories that avored e-commerce has.
+
+Query Request: 
+
+    query CategoryAllQuery{
+      allCategory {
+            id
+            name
+            slug
+            description
+            meta_title
+            meta_description
+            created_at
+            updated_at
+      }
+    }
+
+Query Response:
+
+    {
+    "data": {
+        "allCategory": [
+            {
+                "id": "3c748da3-5766-42dd-ae0c-c9dfc8a51a9c",
+                "name": "PHP",
+                "slug": "php",
+                "description": null,
+                "meta_title": null,
+                "meta_description": null,
+                "created_at": "2022-01-03 21:27:15",
+                "updated_at": "2022-01-03 21:27:15"
+            },
+            {
+                "id": "b4f8a5a5-01a6-4fd8-9903-8ff4b7fd08b1",
+                "name": "Laravel",
+                "slug": "laravel",
+                "description": null,
+                "meta_title": null,
+                "meta_description": null,
+                "created_at": "2022-01-03 21:27:15",
+                "updated_at": "2022-01-03 21:27:15"
+            },
+            ...
+            ...
+    }
 
 
