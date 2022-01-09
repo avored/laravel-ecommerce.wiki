@@ -233,7 +233,7 @@ Query Response:
 
 #### Cart Items Query
 
-This query is to fetch all the cart items that belongs to a user. To use this query you need to provide the header bearer token but it get the token you not can use the auth mutation without user email and password it will work. 
+This query is to fetch all the cart items that belong to a visitor. To use this query you need to provide the header bearer token but it get the token you not can use the auth mutation without customer's email and password it will work. 
 
 Query Request: 
 
@@ -271,7 +271,7 @@ Query Response:
 
 #### Address All Query 
 
-This query is providing all the address that belongs to a logged-in user. To get the result from this query you need a user auth token.
+This query is providing all the address that belongs to a logged-in customer. To get the result from this query you need a customer auth token.
 
 Query Request: 
 
@@ -322,9 +322,9 @@ Query Response:
     }
 
 
-#### User Address Query 
+#### Customer Address Query 
 
-This query is providing a single address that belongs to a logged-in user. To get the result from this query you need a user auth token.
+This query is providing a single address that belongs to a logged-in customer. To get the result from this query you need a customer auth token.
 
 Query Request: 
 
@@ -370,4 +370,36 @@ Query Response:
       }
     }
 
+
+#### Logged In customer query 
+
+This query is providing information about the logged-in customer. To get the result from this query you need a customer's auth token.
+
+Query Request: 
+
+    query GetCustomer {
+      customerQuery {
+            id
+            first_name
+            last_name
+            email
+            created_at
+            updated_at
+      }
+    }
+
+Query Response:
+
+    {
+      "data": {
+        "customerQuery": {
+            "id": "a1cba2cf-92a6-48a3-86ab-8dfa2a1367f1",
+            "first_name": "Purvesh",
+            "last_name": "Patel",
+            "email": "ind.purvesh@gmail.com",
+            "created_at": "2022-01-05 00:03:29",
+            "updated_at": "2022-01-05 22:49:49"
+        }
+      }
+    }
 
