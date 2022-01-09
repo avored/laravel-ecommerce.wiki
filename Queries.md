@@ -403,3 +403,41 @@ Query Response:
       }
     }
 
+
+
+#### Logged In customer all orders query 
+
+This query is providing information about the logged-in customer orders which included all the orders that have customer placed with the store. To get the result from this query you need a customer's auth token.
+
+Query Request: 
+
+    query AllOrders{
+        allOrders {
+                id
+                shipping_option
+                payment_option
+                order_status_name
+                created_at
+                updated_at
+        }
+    }
+
+Query Response:
+
+    {
+      "data": {
+        "allOrders": [
+            {
+                "id": "a967ab15-694f-4192-8e79-bccf953bc387",
+                "shipping_option": "pickup",
+                "payment_option": "cash-on-delivery",
+                "order_status_name": "Pending",
+                "created_at": "2022-01-07 01:46:10",
+                "updated_at": "2022-01-07 01:46:10"
+            },
+            ...
+            ...
+        ]
+      }
+    }
+
