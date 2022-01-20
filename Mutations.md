@@ -61,12 +61,12 @@ Query Request:
 Query Response:
 
     {
-      "data": {
-        "login": {
+    "data": {
+        "register": {
             "token_type": "Bearer",
-            "access_token": "eyJ0eXAi********",
+            "access_token": "eyJ0eXAiOiJKV1QiLCJh*********",
             "expires_in": 31536000,
-            "refresh_token": "25847f285271*********"
+            "refresh_token": "def50200aff4577346c64f7eaabdfbdda9b3ae7d641f48a*****"
         }
-      }
-    } 
+    }
+}
