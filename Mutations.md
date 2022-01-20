@@ -35,3 +35,38 @@ Query Response:
         }
       }
     } 
+
+#### Register Mutation
+
+Register mutation is used to register a customer to a server and so in response you will get the token to validate the user. 
+
+Query Request: 
+
+    mutation CustomerRegistration (
+        $email: String!
+        $password: String!
+        $first_name: String!
+        $last_name: String!
+    ) {
+        register (
+          first_name: $first_name,
+          last_name: $last_name,
+          email: $email,
+          password: $password
+        ) {
+          access_token
+        }
+    }
+
+Query Response:
+
+    {
+      "data": {
+        "login": {
+            "token_type": "Bearer",
+            "access_token": "eyJ0eXAi********",
+            "expires_in": 31536000,
+            "refresh_token": "25847f285271*********"
+        }
+      }
+    } 
